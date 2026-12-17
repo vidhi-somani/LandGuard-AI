@@ -1,0 +1,139 @@
+{
+  "model_name": "RandomForestClassifier",
+  "model_version": "rf-v1",
+  "dataset_type": "Synthetic (simulated)",
+  "dataset_rows": 3000,
+  "train_rows": 2400,
+  "test_rows": 600,
+  "trained_at": "2026-10-26T19:10:03",
+  "accuracy": 0.565,
+  "precision": 0.6073619631901841,
+  "recall": 0.5981873111782477,
+  "f1": 0.6027397260273972,
+  "roc_auc": 0.6016689315917745,
+  "confusion_matrix": [
+    [
+      141,
+      128
+    ],
+    [
+      133,
+      198
+    ]
+  ],
+  "top_features": {
+    "schedule_buffer_days": 0.0774,
+    "historical_delay_rate_region_pct": 0.0712,
+    "days_since_project_start": 0.0687,
+    "project_progress_pct": 0.0674,
+    "ownership_verification_pending_pct": 0.0672,
+    "planned_duration_days": 0.0604,
+    "compensation_pending_pct": 0.0558,
+    "total_land_area_ha": 0.0519,
+    "pending_parcels": 0.0502,
+    "completed_parcels": 0.0481,
+    "landowners_count_est": 0.0464,
+    "unresolved_objections_count": 0.0447
+  },
+  "input_columns": [
+    "state",
+    "project_type",
+    "acquisition_model",
+    "current_stage",
+    "total_parcels",
+    "completed_parcels",
+    "pending_parcels",
+    "total_land_area_ha",
+    "landowners_count_est",
+    "ownership_verification_pending_pct",
+    "unresolved_objections_count",
+    "compensation_pending_pct",
+    "approval_delay_days",
+    "right_of_way_complexity",
+    "resettlement_required",
+    "environmental_clearance_pending",
+    "days_since_project_start",
+    "planned_duration_days",
+    "schedule_buffer_days",
+    "historical_delay_rate_region_pct",
+    "weather_disruption_days",
+    "policy_or_regulatory_change",
+    "survey_rework_required",
+    "funding_or_payment_bottleneck",
+    "project_progress_pct"
+  ],
+  "categorical": [
+    "state",
+    "project_type",
+    "acquisition_model",
+    "current_stage",
+    "right_of_way_complexity"
+  ],
+  "numeric": [
+    "total_parcels",
+    "completed_parcels",
+    "pending_parcels",
+    "total_land_area_ha",
+    "landowners_count_est",
+    "ownership_verification_pending_pct",
+    "unresolved_objections_count",
+    "compensation_pending_pct",
+    "approval_delay_days",
+    "resettlement_required",
+    "environmental_clearance_pending",
+    "days_since_project_start",
+    "planned_duration_days",
+    "schedule_buffer_days",
+    "historical_delay_rate_region_pct",
+    "weather_disruption_days",
+    "policy_or_regulatory_change",
+    "survey_rework_required",
+    "funding_or_payment_bottleneck",
+    "project_progress_pct"
+  ],
+  "categories": {
+    "state": [
+      "Andhra Pradesh",
+      "Bihar",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jharkhand",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Odisha",
+      "Punjab",
+      "Rajasthan",
+      "Tamil Nadu",
+      "Telangana",
+      "Uttar Pradesh"
+    ],
+    "project_type": [
+      "Highway",
+      "Irrigation",
+      "Railway",
+      "Transmission",
+      "Urban Infrastructure"
+    ],
+    "acquisition_model": [
+      "Direct Purchase",
+      "Negotiated Settlement",
+      "Right of Way",
+      "Statutory Acquisition"
+    ],
+    "current_stage": [
+      "Compensation",
+      "Notice and Objections",
+      "Ownership Verification",
+      "Possession/Handover",
+      "Survey",
+      "Valuation"
+    ],
+    "right_of_way_complexity": [
+      "High",
+      "Low",
+      "Medium"
+    ]
+  }
+}
